@@ -9,7 +9,6 @@ import androidx.fragment.app.viewModels
 import androidx.navigation.fragment.navArgs
 import com.ajay.interviewprepapp.R
 import com.ajay.interviewprepapp.databinding.FragmentUserDetailsBinding
-import com.ajay.interviewprepapp.databinding.FragmentUsersListBinding
 import com.bumptech.glide.Glide
 import dagger.hilt.android.AndroidEntryPoint
 import java.lang.StringBuilder
@@ -27,7 +26,7 @@ class UserDetailsFragment : Fragment() {
     override fun onCreateView(
         inflater: LayoutInflater, container: ViewGroup?,
         savedInstanceState: Bundle?
-    ): View? {
+    ): View {
         _binding = FragmentUserDetailsBinding.inflate(layoutInflater)
         return binding.root
     }
@@ -79,11 +78,5 @@ class UserDetailsFragment : Fragment() {
     override fun onDestroyView() {
         super.onDestroyView()
         _binding = null
-    }
-
-    companion object {
-
-        @JvmStatic
-        fun newInstance() = UserDetailsFragment()
     }
 }
