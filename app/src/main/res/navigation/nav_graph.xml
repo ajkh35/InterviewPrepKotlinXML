@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/users_list_fragment">
+
+    <fragment
+        android:id="@+id/users_list_fragment"
+        android:name="com.ajay.interviewprepapp.users_list_screen.UsersListFragment"
+        android:label="UsersList">
+
+        <action
+            android:id="@+id/action_usersListFragment_to_userDetailsFragment"
+            app:destination="@id/user_details_fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/user_details_fragment"
+        android:name="com.ajay.interviewprepapp.user_details_screen.UserDetailsFragment"
+        android:label="UserDetails">
+
+        <argument
+            android:name="userId"
+            app:argType="integer" />
+    </fragment>
+
+</navigation>
